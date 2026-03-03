@@ -1,0 +1,22 @@
+# Embedding cache (rebuilt automatically on first run, ~74 MB)
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.venv/
+.env
+*.egg-info/
+dist/
+build/

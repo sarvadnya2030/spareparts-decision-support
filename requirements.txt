@@ -1,0 +1,27 @@
+# Tool 1 — Spare Parts XAI Decision-Support System
+# All packages below are already installed on this machine.
+# This file is for documentation and fresh-environment installs.
+
+# Web dashboard
+streamlit>=1.40.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0
+xlsxwriter>=3.2.0
+
+# ML & statistics
+xgboost>=1.7.0
+scikit-learn>=1.3.0
+scipy>=1.11.0
+
+# Embeddings via sentence-transformers (all-MiniLM-L6-v2, 384-dim)
+# Model is cached locally — no Ollama server required
+sentence-transformers>=2.7.0
+
+# Vector similarity search
+faiss-cpu>=1.7.4
+
+# Visualisation
+plotly>=5.15.0

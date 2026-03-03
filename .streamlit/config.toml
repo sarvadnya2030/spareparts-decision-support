@@ -1,0 +1,12 @@
+[server]
+maxUploadSize = 200
+enableCORS = false
+enableXsrfProtection = true
+
+[theme]
+base = "dark"
+primaryColor = "#7aa2f7"
+backgroundColor = "#0d1117"
+secondaryBackgroundColor = "#1e1e2e"
+textColor = "#c9d1d9"
+font = "sans serif"
