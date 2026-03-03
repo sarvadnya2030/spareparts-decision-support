@@ -2,7 +2,8 @@
 
 A production-grade analytics engine that analyses **50,119 spare parts** across **208,072 transactions** (FY23–FY26) to identify dead stock, duplicates, and obsolete inventory — with fully explainable, rule-based reasoning for every flagged material.
 
-**Live demo:** [Streamlit Cloud link once deployed]
+**Repo:** https://github.com/sarvadnya2030/spareparts-decision-support
+**Live demo:** *(deploy via [share.streamlit.io](https://share.streamlit.io) — see instructions below)*
 
 ---
 
@@ -201,8 +202,8 @@ Tiers: **High** ≥ 0.80 · **Medium** ≥ 0.60 · **Low** ≥ 0.40 · **None** 
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/<your-username>/spare-parts-xai.git
-cd spare-parts-xai
+git clone https://github.com/sarvadnya2030/spareparts-decision-support.git
+cd spareparts-decision-support
 
 # 2. Install dependencies  (Python 3.10+)
 pip install -r requirements.txt
